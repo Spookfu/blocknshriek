@@ -1,0 +1,1 @@
+$item replace entity @s hotbar.$(slot) with minecraft:$(pane)_stained_glass_pane[minecraft:custom_name=[{"text":"[ ","color":"white","italic":false},{"text":"ʀᴜɴᴇ ꜱʟᴏᴛ $(slotName)","color":"gold","bold":true,"italic":false},{"text":" ]","color":"white","italic":false}],minecraft:custom_data={runeSlot:$(slotName)b,protectedHotbar:1b,protectedSlot:$(slot)b}]

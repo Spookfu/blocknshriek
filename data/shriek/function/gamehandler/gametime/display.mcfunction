@@ -1,0 +1,6 @@
+scoreboard players operation .minutes shriekClock = .time shriekClock
+scoreboard players operation .minutes shriekClock /= .sixty shriekClock
+scoreboard players operation .seconds shriekClock = .time shriekClock
+scoreboard players operation .seconds shriekClock %= .sixty shriekClock
+execute if score .seconds shriekClock matches 10.. run bossbar set minecraft:game_timer name [{"text":"Game Time","color":"gold","bold":true},{"text":" - ","color":"gray","bold":false},{"score":{"name":".minutes","objective":"shriekClock"},"color":"white","bold":false},{"text":"ᴍ : ","color":"white","bold":false},{"score":{"name":".seconds","objective":"shriekClock"},"color":"white","bold":false},{"text":"ꜱ","color":"white","bold":false}]
+execute if score .seconds shriekClock matches ..9 run bossbar set minecraft:game_timer name [{"text":"Game Time","color":"gold","bold":true},{"text":" - ","color":"gray","bold":false},{"score":{"name":".minutes","objective":"shriekClock"},"color":"white","bold":false},{"text":"ᴍ : 0","color":"white","bold":false},{"score":{"name":".seconds","objective":"shriekClock"},"color":"white","bold":false},{"text":"ꜱ","color":"white","bold":false}]

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "used": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:barrel"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "shriek:gamehandler/loot/triggers/barrel"
+  }
+}

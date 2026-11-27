@@ -1,0 +1,3 @@
+$execute unless data entity @s Inventory[{Slot:0b,components:{"minecraft:custom_data":{protectedSlot:0b}}}] run function shriek:gamehandler/loot/runes/rune_slot_restore {"slot":0,"slotName":1,"pane":"$(pane)","color":"$(color)"}
+$execute unless data entity @s Inventory[{Slot:1b,components:{"minecraft:custom_data":{protectedSlot:1b}}}] run function shriek:gamehandler/loot/runes/rune_slot_restore {"slot":1,"slotName":2,"pane":"$(pane)","color":"$(color)"}
+$execute unless data entity @s Inventory[{Slot:2b,components:{"minecraft:custom_data":{protectedSlot:2b}}}] run function shriek:gamehandler/loot/runes/rune_slot_restore {"slot":2,"slotName":3,"pane":"$(pane)","color":"$(color)"}

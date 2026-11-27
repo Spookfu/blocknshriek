@@ -29,18 +29,16 @@ item replace entity @a armor.head with minecraft:iron_helmet
 item replace entity @a armor.chest with minecraft:iron_chestplate
 item replace entity @a armor.legs with minecraft:iron_leggings
 item replace entity @a armor.feet with minecraft:iron_boots
-item replace entity @a weapon.offhand with minecraft:shield
+item replace entity @a hotbar.8 with minecraft:shield
 item replace entity @a hotbar.0 with minecraft:iron_sword
 item replace entity @a hotbar.1 with minecraft:iron_axe
 item replace entity @a hotbar.2 with minecraft:bow
 item replace entity @a hotbar.3 with minecraft:arrow 64
-item replace entity @a hotbar.4 with minecraft:cooked_beef 16
-item replace entity @a hotbar.5 with minecraft:crossbow
+item replace entity @a hotbar.5 with minecraft:cooked_beef 16
 item replace entity @a hotbar.6 with golden_apple 3
 gamemode spectator @a[tag=!.mapTeam1,tag=!.mapTeam2,tag=!.mapTeam3]
 tp @a[tag=!.mapTeam1,tag=!.mapTeam2] -128 -49 44
 
+function shriek:gamehandler/start/game_setup
+
 execute as @a at @s run playsound minecraft:music_disc.precipice master @s ~ ~ ~ 15 1 0.1
-
-scoreboard objectives add mapKills playerKillCount
-

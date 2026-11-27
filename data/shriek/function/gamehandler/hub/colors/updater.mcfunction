@@ -6,6 +6,19 @@ execute as @s run function shriek:gamehandler/hub/team_iden
 tag @s add .mapSelectionVisualPause
 execute as @s run schedule function shriek:gamehandler/hub/colors/visualpause 2s
 
+# Team Listing
+execute store result score blue teams run team list Blue
+execute store result score red teams run team list Red
+execute store result score orange teams run team list Orange
+execute store result score yellow teams run team list Yellow
+execute store result score green teams run team list Green
+execute store result score purple teams run team list Purple
+execute store result score spectators teams run team list Spectators
+
+# Total Player Counting
+execute store result score totalPlayers teams run list
+execute store result score activePlayers teams run scoreboard players operation totalPlayers teams -= spectators teams
+
 ## Teams
 # Empty Teams
 execute if score red teams matches 0 run data modify entity @e[limit=1,type=text_display,tag=redColorText] text set value [{"text":"Red","color":"red"},{"text":"\n"},{"text":"❌ ᴇᴍᴘᴛʏ","color":"red","bold":true}]
@@ -27,20 +40,4 @@ execute if score orange teams matches 1.. run data modify entity @e[limit=1,type
 execute if score spectators teams matches 0 run data modify entity @e[limit=1,type=text_display,tag=spectatorColorText] text set value [{"text":"Spectators","bold":true,"color":"gray"},{"text":"\n"},{"text":"ᴇᴍᴘᴛʏ","color":"red","bold":true}]
 execute if score spectators teams matches 1.. run data modify entity @e[limit=1,type=text_display,tag=spectatorColorText] text set value [{"text":"Spectators","bold":true,"color":"gray"},{"text":"\n"},{"score":{"name":"spectators","objective":"teams"},"color":"white"},{"text":" Ghosting","color":"white"}]
 
-# Team Listing
-execute store result score blue teams run team list Blue
-execute store result score red teams run team list Red
-execute store result score orange teams run team list Orange
-execute store result score yellow teams run team list Yellow
-execute store result score green teams run team list Green
-execute store result score purple teams run team list Purple
-execute store result score spectators teams run team list Spectators
-
-# Total Player Counting
-execute store result score totalPlayers teams run list
-execute store result score activePlayers teams run scoreboard players operation totalPlayers teams -= spectators teams 
-
-
 function shriek:gamehandler/hub/maps/updater
-function shriek:gamehandler/hub/colors/updater
-

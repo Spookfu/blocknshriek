@@ -10,7 +10,7 @@ execute if entity @a[scores={mapKills=1},tag=.mapChosenIsCrypt] run scoreboard p
 execute if entity @a[scores={mapKills=1},tag=.mapChosenIsStalking] run scoreboard players set .mapSelected mapVoting 2
 execute if entity @a[scores={mapKills=1},tag=.mapChosenIsSculk] run scoreboard players set .mapSelected mapVoting 1
 
-scoreboard objectives remove mapKills
+function shriek:gamehandler/cleanup
 tp @a -13.5 -60 57.5 180 0
 
 execute at @a run summon firework_rocket ~2 ~ ~ {LifeTime:30,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"star",has_twinkle:true,has_trail:true,colors:[I;16711680],fade_colors:[I;16755517]}]}}}}

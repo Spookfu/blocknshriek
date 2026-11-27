@@ -11,8 +11,8 @@ execute if score activePlayers teams matches ..0 run tellraw @a ["",{"text":" NO
 execute if score activePlayers teams matches 1 run scoreboard players set game gameHandler -1
 execute if score activePlayers teams matches 1 run tellraw @a ["",{"text":" NOT ENOUGH PLAYERS.","color":"red","bold":true},{"text":" At least one more player is needed!"}]
 
-execute if score total mapVoting matches 0 run scoreboard players set game gameHandler -1
-execute if score total mapVoting matches 0 run tellraw @a ["",{"text":" CHOOSE A MAP FIRST.","color":"red","bold":true},{"text":" At least one person must vote for a map!"}]
+execute if score .totalVotes mapVoting matches 0 run scoreboard players set game gameHandler -1
+execute if score .totalVotes mapVoting matches 0 run tellraw @a ["",{"text":" CHOOSE A MAP FIRST.","color":"red","bold":true},{"text":" At least one person must vote for a map!"}]
 
 # Feedback Sound / Fail
 execute as @a at @a run playsound minecraft:entity.villager.no master @s ~ ~ ~ 1 1 1

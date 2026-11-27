@@ -1,11 +1,4 @@
-scoreboard players set @a[scores={shrieker-status=0},tag=!shrieked] shrieker-cd 120
-tag @a[scores={shrieker-status=0}] add shrieked
-
-# Removes one from the timer score. 
-scoreboard players remove @a[scores={shrieker-cd=1..},tag=!hiding,tag=shrieked] shrieker-cd 1
-
-# Runs the schedule again in 1s
-execute if entity @a[scores={shrieker-cd=1..}] run schedule function shriek:gamehandler/shrieker/timing 1s
-
-# # If cooldown complete (shrieker-timer score of 0 or less), run the returner function.
-execute as @a[scores={shrieker-cd=..0},tag=shrieked] run function shriek:gamehandler/shrieker/returner
+scoreboard players remove @a[tag=shrieked,scores={shrieker-cd=1..}] shrieker-cd 1
+execute as @a[tag=shrieked,scores={shrieker-cd=1..}] run function shriek:gamehandler/shrieker/weapon/empty_weapon
+execute as @a[tag=shrieked,scores={shrieker-cd=..0}] run function shriek:gamehandler/shrieker/weapon/returner
+execute if entity @a[tag=shrieked] run schedule function shriek:gamehandler/shrieker/timing 1s replace
