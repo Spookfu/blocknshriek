@@ -1,1 +1,1 @@
-tag @a[tag=.mapSelectionVisualPause] remove .mapSelectionVisualPause
+tag @s[tag=.mapSelectionVisualPause] remove .mapSelectionVisualPause

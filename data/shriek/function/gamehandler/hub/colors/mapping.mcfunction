@@ -9,6 +9,7 @@ playsound minecraft:ui.cartography_table.take_result master @s ~ ~ ~ 0.5 1 0.5
 particle minecraft:poof ~ ~ ~ 0 1 0 1 50 normal
 
 effect give @s glowing infinite 1 true
+effect give @s absorption 3 0 true
 
 execute as @e[type=interaction,tag=redColorInteraction] on target run function shriek:gamehandler/hub/colors/shared/checks {"team":"Red","color":"red","text":"RED","score":"red"}
 execute as @e[type=interaction,tag=orangeColorInteraction] on target run function shriek:gamehandler/hub/colors/shared/checks {"team":"Orange","color":"#FC7546","text":"ORANGE","score":"orange"}
@@ -17,3 +18,5 @@ execute as @e[type=interaction,tag=greenColorInteraction] on target run function
 execute as @e[type=interaction,tag=blueColorInteraction] on target run function shriek:gamehandler/hub/colors/shared/checks {"team":"Blue","color":"blue","text":"BLUE","score":"blue"}
 execute as @e[type=interaction,tag=purpleColorInteraction] on target run function shriek:gamehandler/hub/colors/shared/checks {"team":"Purple","color":"light_purple","text":"PURPLE","score":"purple"}
 execute as @e[type=interaction,tag=spectatorColorInteraction] on target run function shriek:gamehandler/hub/colors/shared/checks {"team":"Spectators","color":"gray","text":"SPECTATORS","score":"spectators"}
+
+tag @s add .mapSelectionVisualPause

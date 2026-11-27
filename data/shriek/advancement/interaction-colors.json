@@ -3,13 +3,6 @@
         "requirement": {
             "trigger": "player_interacted_with_entity",
       "conditions": {
-        "player": {
-          "stepping_on": {
-            "block": {
-              "blocks": "minecraft:deepslate_tiles"
-            }
-          }
-        },
         "entity": {
           "type": "minecraft:interaction",
           "team": "colormappers"
